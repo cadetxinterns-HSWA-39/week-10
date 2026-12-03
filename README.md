@@ -7,8 +7,6 @@ Phase 4 (BI, Strategy \& Final Delivery), sprint 1 of 3.
 ## Team
 
 * Odetunde Olumide Temitope — Data Scientist
-* Kukoyi Zainab Omotola — Data Analyst
-* Nyong Asuabiat — Data Analyst
 
 ## What's in this folder
 
