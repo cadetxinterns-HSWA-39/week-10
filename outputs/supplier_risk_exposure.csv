@@ -1,0 +1,9 @@
+supplier_id,name,region,lines,spend,late_pct,lead,spend_share_pct
+SUP0001,Shenzhen OEM Supplies,South China,17490,39439157083.27,14.73,19.48,12.64
+SUP0002,Guangzhou Local Vendor Supplies,South China,17227,37715690508.02,14.97,10.51,12.09
+SUP0003,Shanghai Distributor Supplies,East China,17450,39188775296.85,14.58,16.53,12.56
+SUP0004,Ningbo Distributor Supplies,East China,17057,38025017578.72,15.57,18.51,12.19
+SUP0005,Tianjin OEM Supplies,North China,17987,40256023887.03,14.67,28.48,12.9
+SUP0006,Qingdao Distributor Supplies,East China,17908,39111078783.99,14.4,10.48,12.53
+SUP0007,Suzhou Local Vendor Supplies,East China,17579,39045581644.58,15.67,12.55,12.51
+SUP0008,Hangzhou OEM Supplies,East China,17379,39246104325.24,15.85,26.54,12.58

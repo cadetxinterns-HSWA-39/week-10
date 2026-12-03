@@ -1,0 +1,32 @@
+area,rule,records_tested,records_failed,failure_pct,result,note
+Sales,"order line key (so_id, line_number) is unique",130402,0,0.0,PASS,
+Sales,quantity is positive,130402,0,0.0,PASS,
+Sales,line_total = quantity x unit_price,130402,0,0.0,PASS,
+Sales,unit_price equals the catalogue price,130402,0,0.0,PASS,
+Sales,gst_amount = line_total x gst_rate,130402,0,0.0,PASS,
+Sales,order total equals the sum of its lines,20000,0,0.0,PASS,
+Sales,delivery_date is not before order_date,130402,0,0.0,PASS,
+Sales,cancelled order lines have no delivery date,12746,12746,100.0,ISSUE,"cancelled orders still carry a delivery date, so delivery_date must not be read as a delivery"
+Sales,delivered lines have an invoice,117656,0,0.0,PASS,
+Sales,invoice_id is not flagged ambiguous,130402,2555,1.9593257772120058,ISSUE,invoice number shared by more than one order; invoice-level joins are unsafe
+Sales,invoice due date is not before invoice date,117656,0,0.0,PASS,
+Purchases,"PO line key (po_id, line_number) is unique",155495,0,0.0,PASS,
+Purchases,line_total = quantity x unit_cost,155495,0,0.0,PASS,
+Purchases,PO total equals the sum of its lines,24000,0,0.0,PASS,
+Purchases,"received lines have a received date, others do not",155495,0,0.0,PASS,
+Purchases,expected delivery is not before the order date,155495,0,0.0,PASS,
+Purchases,received date is not before the order date,140077,0,0.0,PASS,
+Purchases,po_actual_lead_days = received - ordered,140077,0,0.0,PASS,
+Purchases,PO unit cost within 25% of the catalogue cost,155495,22688,14.590822856040386,INFO,"purchase price varies -28% to +66% around the catalogue cost (mean +6.1%); information, not an error"
+Positions,one row per product-branch position,180,0,0.0,PASS,
+Positions,reorder level is below max stock,180,0,0.0,PASS,
+Positions,safety stock does not exceed the reorder level,180,0,0.0,PASS,
+Positions,stock_value = current_stock x unit_cost,180,0,0.0,PASS,
+Positions,current stock is within 10x of max stock,180,180,100.0,ISSUE (impact),recorded stock is 333x max stock (the Week 3/5 scale mismatch)
+Ledger,movement_id is unique,237230,0,0.0,PASS,
+Ledger,quantity is positive,237230,0,0.0,PASS,
+Ledger,running balance = previous balance + signed movement,237230,0,0.0,PASS,
+Ledger,no negative balance,237230,0,0.0,PASS,
+Ledger,final balance equals recorded current_stock,180,14,7.777777777777778,ISSUE (impact),positions where the position table and the ledger disagree
+Ledger,ADJUSTMENT direction is recorded,2454,2454,100.0,ISSUE,"the quantity is unsigned, so direction is not stored; it is read from the running balance (every balance reconciles with that reading, Week 3)"
+Ledger,movements fall inside the sales period,237230,1466,0.6179656873076761,INFO,"1,466 movements dated 2025-01 (partial month)"

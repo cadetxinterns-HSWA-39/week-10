@@ -1,0 +1,8 @@
+indicator,baseline_mean,baseline_sd,lower_limit,upper_limit,alerts_baseline_months,alerts_monitored_months,monitored_mean,shift_pct,shift_p_value,last_3_months_mean,status_last_3_months
+Sales orders cancelled (%),9.488,1.557,4.817,14.159,0,2,10.233,7.859,0.111,11.316,normal
+Purchase lines cancelled (%),9.754,1.982,3.807,15.701,0,0,10.033,2.865,0.673,10.577,normal
+Receipts later than expected (%),14.815,3.014,5.774,23.856,0,0,15.196,2.566,0.44,14.587,normal
+Order-to-receipt lead time (days),17.992,0.399,16.795,19.189,0,1,17.808,-1.024,0.076,17.778,normal
+Delivered units not in ledger (%),8.111,0.841,5.587,10.635,0,0,7.954,-1.932,0.585,8.45,normal
+"Adjustments per 1,000 movements",10.303,2.993,1.325,19.281,1,0,10.729,4.133,0.148,10.077,normal
+Delivered units (thousand),17.45,1.566,12.753,22.147,1,0,16.854,-3.417,0.111,16.378,normal

@@ -1,0 +1,11 @@
+outcome,flow,keys,source_units,ledger_units,share_of_keys_pct
+matched,Sales -> OUT,92792.0,1084893.0,1084893.0,88.86590434599398
+short,Sales -> OUT,2262.0,50921.0,26705.0,2.1662931678446244
+missing,Sales -> OUT,9364.0,99125.0,0.0,8.96780248616139
+over,Sales -> OUT,0.0,0.0,0.0,0.0
+phantom,Sales -> OUT,1266.0,0.0,13234.0,1.2124346377061426
+matched,Purchases -> IN,110594.0,19667424.0,19667424.0,88.88978194298207
+short,Purchases -> IN,2685.0,917219.0,481815.0,2.158065216168209
+missing,Purchases -> IN,11138.0,1802480.0,0.0,8.952152840849722
+over,Purchases -> IN,0.0,0.0,0.0,0.0
+phantom,Purchases -> IN,1526.0,0.0,248556.0,1.226520491572695

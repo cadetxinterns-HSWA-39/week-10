@@ -1,0 +1,12 @@
+dimension,indicator,groups,lowest_group,lowest,highest_group,highest,gap_pct,p_value,flag
+branch,Sales orders cancelled (%),6,DEL001,9.177,HYD001,10.477,14.163,0.562,False
+branch,Purchase lines cancelled (%),6,KOL001,9.39,HYD001,10.459,11.393,0.0,False
+branch,Receipts later than expected (%),6,AHM001,14.27,PUN001,15.712,10.1,0.0,False
+branch,Order-to-receipt lead time (days),6,HYD001,17.602,DEL001,18.136,3.033,0.0,False
+branch,Days later than expected (average),6,AHM001,0.544,PUN001,0.627,15.237,0.0,False
+branch,Delivered units not in ledger (% of keys),6,DEL001,9.661,AHM001,10.396,7.613,0.147,False
+branch,"Adjustments per 1,000 movements",6,AHM001,9.724,HYD001,11.744,20.782,0.081,False
+supplier,Purchase lines cancelled (%),8,SUP0006,9.281,SUP0004,10.692,15.204,0.0,False
+supplier,Receipts later than expected (%),8,SUP0006,14.396,SUP0008,15.852,10.119,0.0,False
+supplier,Order-to-receipt lead time (days),8,SUP0006,10.481,SUP0005,28.479,171.708,0.0,True
+supplier,Days later than expected (average),8,SUP0005,0.563,SUP0007,0.631,12.112,0.0,False
