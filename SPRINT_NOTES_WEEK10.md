@@ -6,7 +6,7 @@
 - Kukoyi Zainab Omotola — Data Analyst
 - Nyong Asuabiat — Data Analyst
 
-**Scrum Master this week:** _(to be filled in by the team)_
+**Scrum Master this week:** Odetunde Olumide Temitope
 
 **Sprint scope:** Data Integrity & Error Detection, Inventory Movement Anomaly Detection, Stock Shrinkage Detection, Operational Risk Monitoring
 
