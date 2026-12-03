@@ -3,8 +3,7 @@
 ## Team
 
 - Odetunde Olumide Temitope — Data Scientist
-- Kukoyi Zainab Omotola — Data Analyst
-- Nyong Asuabiat — Data Analyst
+
 
 **Scrum Master this week:** Odetunde Olumide Temitope
 
